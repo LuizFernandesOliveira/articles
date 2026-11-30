@@ -12,4 +12,5 @@ decodificando o comportamento nos relacionamentos
 
 ## 5 - A vida com um sexto sentido para o apego: o estilo de apego ansioso
  - voce é tão problemático quanto seu relacionamento atual
+ - um sistema de apego sensível
  - 
