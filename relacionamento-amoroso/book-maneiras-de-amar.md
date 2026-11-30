@@ -8,3 +8,6 @@ decodificando o comportamento nos relacionamentos
  - Laços evolucionários
  - Comportamento de protesto na era digital
  - Da teroria à prática - desenvolvendo intervenções específicas 
+
+
+## 5 - A vida com um sexto sentido para o apego: o estilo de apego ansioso
